@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<KeyValueMapOperations async="false" continueOnError="false" enabled="true" name="GetRequestParams" mapIdentifier="tailor-request-kvm">
+    <DisplayName>GetRequestParams</DisplayName>
+    <Properties/>
+    <ExclusiveCache>false</ExclusiveCache>
+    <ExpiryTimeInSecs>300</ExpiryTimeInSecs>
+    <!-- Get target URL from KVM -->
+    <Get assignTo="private.targetUrl">
+        <Key>
+            <Parameter>target_url</Parameter>
+        </Key>
+    </Get>
+    <Get assignTo="private.clientName">
+        <Key>
+            <Parameter>client_Name</Parameter>
+        </Key>
+    </Get>
+    <Get assignTo="private.clientUUID">
+        <Key>
+            <Parameter>client_UUID</Parameter>
+        </Key>
+    </Get>
+    <Get assignTo="private.BUCount">
+        <Key>
+            <Parameter>BU_Count</Parameter>
+        </Key>
+    </Get>
+    <Get assignTo="private.domain">
+        <Key>
+            <Parameter>domain</Parameter>
+        </Key>
+    </Get>
+    <Scope>environment</Scope>
+</KeyValueMapOperations>
