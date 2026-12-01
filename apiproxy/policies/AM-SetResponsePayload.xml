@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<AssignMessage async="false" continueOnError="false" enabled="true" name="AM-SetResponsePayload">
+    <DisplayName>AM-SetResponsePayload</DisplayName>
+    <Set>
+        <Payload contentType="application/json">
+        {
+          "targetUrl": "{private.targetUrl}",
+          "clientName": "{private.clientName}",
+          "clientUUID": "{private.clientUUID}",
+          "BUCount": "{private.BUCount}",
+          "domain": "{private.domain}"
+        }
+        </Payload>
+    </Set>
+    <AssignTo createNew="true" type="response"/>
+    <IgnoreUnresolvedVariables>true</IgnoreUnresolvedVariables>
+</AssignMessage>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Manifest name="manifest">
+    <Policies>
+        <VersionInfo resourceName="AM-SetResponsePayload" version="SHA-512:f44f0cdd53d22c236d128609f520afa7df63d58e2e2c919646f265652f9ae5d9fdfb19304c85c277c91271c1cfd5b9ea7cfe3a0c369500a60e32da3094663482"/>
+        <VersionInfo resourceName="GetRequestParams" version="SHA-512:a783197729a51fb9fb981e2401e38da9a3f207d8e6f57cf48e7b5e589e2b3dc86d8b1d97d89e32ecea7124f7fe5625aa3c8407b7c07d5ece3a3de6fbae7347d5"/>
+    </Policies>
+    <ProxyEndpoints>
+        <VersionInfo resourceName="default" version="SHA-512:b6ac4f05d5f8784d55d8b7120cb90c0a38219ae46230ec57215fce9bef22a0e60225148fba736c95c75a9d1a2bf78f7967f9228653f2396e337634dd6de739e5"/>
+    </ProxyEndpoints>
+    <Resources/>
+    <SharedFlows/>
+    <TargetEndpoints/>
+</Manifest>
